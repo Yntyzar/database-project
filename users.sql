@@ -1,0 +1,1 @@
+SELECT * FROM pin2.users;
